@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>NESGREEN — Workspace</title>
+<meta name="theme-color" content="#050505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/workspace-app.css">
+</head>
+<body>
+
+<div class="boot" id="boot">CARREGANDO…</div>
+
+<div class="bg" id="bgA"></div><div class="bg" id="bgB"></div><div class="veil"></div>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Voltar ao site"><img src="assets/img/ws-logo.webp" alt="NESGREEN"><i>/ WORKSPACE</i></a>
+  <div class="sw hidden" id="sw" role="tablist" aria-label="Área">
+    <button id="sw-c" class="on" type="button">OUVIR</button>
+    <button id="sw-a" type="button">PAINEL ADMIN</button>
+  </div>
+  <div class="who">
+    <span id="who">USUÁRIO: <b id="me">…</b></span>
+    <button class="out" id="btn-pass" type="button">MINHA SENHA</button>
+    <button class="out" id="btn-out" type="button">SAIR</button>
+  </div>
+</header>
+
+<main class="wrap" id="app"></main>
+
+<div class="bar" id="bar">
+  <div class="bi"><div class="cover" id="b-cv"></div><div style="min-width:0"><b id="b-t">—</b><small id="b-a">—</small></div></div>
+  <div style="display:grid;gap:8px"><div class="prog" id="b-p"><i id="b-i"></i></div></div>
+  <div style="display:flex;gap:12px;align-items:center"><span class="bt" id="b-time">0:00</span><button class="pb" id="b-pb" type="button" aria-label="Tocar ou pausar"></button></div>
+</div>
+<audio id="au" preload="none"></audio>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
