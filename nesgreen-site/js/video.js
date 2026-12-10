@@ -10,7 +10,7 @@
 (function () {
   'use strict';
 
-  var VIDEO = 'https://youtu.be/Y4dIdOlhM7Y?si=rSF07iB7eveVVBHA';
+  var VIDEO = 'https://www.youtube.com/watch?v=UnLVd9xTOVQ';
 
   /* ---------- link -> código do vídeo ---------- */
   function parse(u) {
