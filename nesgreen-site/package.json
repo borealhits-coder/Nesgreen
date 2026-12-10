@@ -1,0 +1,12 @@
+{
+  "name": "nesgreen-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site press kit NESGREEN + Workspace",
+  "dependencies": {
+    "@supabase/supabase-js": "2.119.1"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
